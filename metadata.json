@@ -1,0 +1,14 @@
+{
+  "name": "brothaman/z12",
+  "versions": [
+    {
+      "version": "1.0.1",
+      "providers": [
+        {
+          "name": "libvirt",
+          "url": "file:///home/aok/Local/Projects/ansible/akarasulu/boxes/z12/brothaman-z12.box"
+        }
+      ]
+    }
+  ]
+}

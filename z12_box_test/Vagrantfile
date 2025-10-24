@@ -1,0 +1,9 @@
+Vagrant.configure("2") do |config|
+  config.vm.box = "brothaman/z12"
+  config.vm.synced_folder ".", "/vagrant", disabled: true
+
+  config.vm.provider :libvirt do |libvirt|
+    libvirt.qemuargs :append => ['-serial', 'pty']
+  end
+end
+

@@ -1,6 +1,6 @@
 Vagrant.configure("2") do |topconfig|
   topconfig.vm.define "brothaman_z12_build" do |config|
-    config.vm.box = "debian/bookworm64"
+    config.vm.box = "generic/debian12"
     config.ssh.insert_key = false
 
     config.vm.provider :libvirt do |libvirt|
@@ -38,13 +38,13 @@ Vagrant.configure("2") do |topconfig|
 
     config.vm.provision "shell", inline: "echo Rebooting now…", reboot: true
 
-    config.vm.provision "ansible" do |ansible|
-      ansible.playbook = "playbook.yml"
-      ansible.limit = "all"
-      ansible.extra_vars = {
-        "foo" => "something",
-      }
-    end
+#    config.vm.provision "ansible" do |ansible|
+#      ansible.playbook = "playbook.yml"
+#      ansible.limit = "all"
+#      ansible.extra_vars = {
+#        "foo" => "something",
+#      }
+#    end
   end
 end
 

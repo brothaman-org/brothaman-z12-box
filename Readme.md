@@ -2,7 +2,7 @@
 
 >**NOTE**: Uses the `vagrant package` command instead of packer (overkill)
 
-Just run build.sh to start a `debian/bookworm64` box and provision it to run brothaman with zfs.
+Just run build.sh to start a `generic/debian12` box and provision it to run brothaman with zfs.
 The akarasulu.nested collection roles are used to provision some parts.
 
 ## TODO
